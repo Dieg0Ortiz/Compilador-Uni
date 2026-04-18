@@ -1,0 +1,78 @@
+/* PROGRAMA DE PRUEBA DEL COMPILADOR
+   Demuestra todas las funcionalidades solicitadas */
+
+// Declaracion e impresion de cadenas
+cadena saludo = "Hola, bienvenido al compilador en español.";
+imprimir(saludo);
+
+// Lectura de cadenas y numeros
+cadena nombre;
+imprimir("Por favor, ingresa tu nombre:");
+leer(nombre);
+
+entero edad;
+imprimir("Ingresa tu edad:");
+leer(edad);
+
+// Evaluacion de expresiones aritmeticas (Enteros y Flotantes)
+flotante altura;
+imprimir("Ingresa tu altura en metros (ej. 1.75):");
+leer(altura);
+
+// Calculos basicos
+entero agno_nacimiento = 2026 - edad;
+flotante doble_altura = altura * 2.0;
+
+imprimir("Naciste aproximadamente en el año:");
+imprimir(agno_nacimiento);
+
+// Uso de sentencias IF-ELSE
+imprimir("--- Evaluacion IF-ELSE ---");
+si (edad >= 18) {
+    imprimir("Eres mayor de edad.");
+} sino {
+    imprimir("Eres menor de edad.");
+}
+
+// Uso de WHILE
+imprimir("--- Ciclo WHILE ---");
+entero contador_while = 0;
+mientras (contador_while < 3) {
+    imprimir("Iteracion while:");
+    imprimir(contador_while);
+    contador_while = contador_while + 1;
+}
+
+// Uso de DO-WHILE
+imprimir("--- Ciclo DO-WHILE ---");
+entero contador_do = 0;
+hacer {
+    imprimir("Iteracion do-while:");
+    imprimir(contador_do);
+    contador_do = contador_do + 1;
+} mientras (contador_do < 2);
+
+// Uso de FOR
+imprimir("--- Ciclo FOR ---");
+para (entero i = 0; i < 3; i = i + 1) {
+    imprimir("Iteracion for:");
+    imprimir(i);
+}
+
+// Uso de SWITCH-CASE (Segun - Caso)
+imprimir("--- Evaluacion SWITCH-CASE ---");
+entero opcion = 2;
+imprimir("Evaluando opcion (es 2):");
+segun (opcion) {
+    caso 1:
+        imprimir("Opcion es 1");
+        romper;
+    caso 2:
+        imprimir("Opcion es 2. Correcto!");
+        romper;
+    defecto:
+        imprimir("Opcion invalida");
+        romper;
+}
+
+imprimir("Fin del programa.");
